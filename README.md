@@ -10,7 +10,7 @@
 > 게임 속 효과는 실제 증상을 단순하게 바꾼 것으로, 실제와 다릅니다.
 
 ## 다운로드
-- **최신 버전: [disease_servial-1.0.22.jar](https://github.com/sonjuwan123456/disease_servial-releases/releases/download/v1.0.22/disease_servial-1.0.22.jar)** (v1.0.22)
+- **최신 버전: [disease_servial-1.0.23.jar](https://github.com/sonjuwan123456/disease_servial-releases/releases/download/v1.0.23/disease_servial-1.0.23.jar)** (v1.0.23)
 - 모든 버전과 바뀐 내용: [릴리스 목록](https://github.com/sonjuwan123456/disease_servial-releases/releases)
 
 ## 목차
@@ -34,13 +34,13 @@
 
 ## 설치
 1. [Fabric 설치 프로그램](https://fabricmc.net/use/)으로 마인크래프트 26.4용 Fabric을 설치합니다.
-2. [릴리스](https://github.com/sonjuwan123456/disease_servial-releases/releases/latest)에서 모드 파일(`disease_servial-1.0.22.jar`)을 받아, Fabric API와 함께 `mods` 폴더에 넣습니다.
+2. [릴리스](https://github.com/sonjuwan123456/disease_servial-releases/releases/latest)에서 모드 파일(`disease_servial-1.0.23.jar`)을 받아, Fabric API와 함께 `mods` 폴더에 넣습니다.
 3. 서버에서 할 때는 **서버와 접속하는 모든 플레이어**가 같은 모드를 넣어야 합니다. 질병 판정은 서버가, 화면·소리 효과는 각자의 게임이 맡습니다.
 
 ## 게임 방법
 
 ### 경고 화면
-이 모드를 처음 하는 사람이 월드나 서버에 처음 들어가면 경고 화면이 한 번 나옵니다. 이미 플레이한 기록이 있는 월드나 서버에서는 나오지 않습니다. 이 모드에는 갑자기 놀라게 하는 장면, 큰 비명, 피와 기괴한 모습, 빠르게 번쩍이거나 흔들리는 화면이 나오니 확인하고 시작해 주세요. 아무 키나 누르거나 클릭하면 넘어갑니다. 다시 보려면 게임 폴더의 `config/disease_servial/warning_seen.txt`를 지우고 게임을 다시 켠 뒤 새 월드에 들어가세요. 글꼴은 네이버 나눔명조(SIL 오픈 폰트 라이선스 1.1)입니다.
+이 모드를 처음 하는 사람이 월드나 서버에 처음 들어가면 경고 화면이 효과음과 함께 한 번 나옵니다. 이미 플레이한 기록이 있는 월드나 서버에서는 나오지 않습니다. 이 모드에는 갑자기 놀라게 하는 장면, 큰 비명, 피와 기괴한 모습, 빠르게 번쩍이거나 흔들리는 화면이 나오니 확인하고 시작해 주세요. 아무 키나 누르거나 클릭하면 넘어갑니다. 다시 보려면 게임 폴더의 `config/disease_servial/warning_seen.txt`를 지우고 게임을 다시 켠 뒤 새 월드에 들어가세요. 글꼴은 네이버 나눔명조(SIL 오픈 폰트 라이선스 1.1)입니다.
 
 ### 병에 걸리는 방법
 - **고정 질병:** 처음 들어오면 무작위로 병 하나에 걸립니다. 이 병은 알약으로 고칠 수 없고, 왼쪽 위 개수에도 들어가지 않습니다.
