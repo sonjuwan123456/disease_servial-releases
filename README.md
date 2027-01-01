@@ -10,7 +10,7 @@
 > 게임 속 효과는 실제 증상을 단순하게 바꾼 것으로, 실제와 다릅니다.
 
 ## 다운로드
-- **최신 버전: [disease_servial-1.0.19.jar](https://github.com/sonjuwan123456/disease_servial-releases/releases/download/v1.0.19/disease_servial-1.0.19.jar)** (v1.0.19)
+- **최신 버전: [disease_servial-1.0.20.jar](https://github.com/sonjuwan123456/disease_servial-releases/releases/download/v1.0.20/disease_servial-1.0.20.jar)** (v1.0.20)
 - 모든 버전과 바뀐 내용: [릴리스 목록](https://github.com/sonjuwan123456/disease_servial-releases/releases)
 
 ## 목차
@@ -34,7 +34,7 @@
 
 ## 설치
 1. [Fabric 설치 프로그램](https://fabricmc.net/use/)으로 마인크래프트 26.4용 Fabric을 설치합니다.
-2. [릴리스](https://github.com/sonjuwan123456/disease_servial-releases/releases/latest)에서 모드 파일(`disease_servial-1.0.19.jar`)을 받아, Fabric API와 함께 `mods` 폴더에 넣습니다.
+2. [릴리스](https://github.com/sonjuwan123456/disease_servial-releases/releases/latest)에서 모드 파일(`disease_servial-1.0.20.jar`)을 받아, Fabric API와 함께 `mods` 폴더에 넣습니다.
 3. 서버에서 할 때는 **서버와 접속하는 모든 플레이어**가 같은 모드를 넣어야 합니다. 질병 판정은 서버가, 화면·소리 효과는 각자의 게임이 맡습니다.
 
 ## 게임 방법
@@ -57,7 +57,7 @@
 ...
 다음 이벤트까지 7:12
 ```
-- 걸린 병을 도감 색으로 보여 주고, 맨 아래에 다음 병까지 남은 시간이 나옵니다. 관리자가 타이머를 멈추면 "(정지)"가 붙습니다.
+- 걸린 병을 도감 색으로 보여 주고, 맨 아래에 다음 병까지 남은 시간이 나옵니다. 관리자가 타이머를 끄면 "00:00 (정지)"로 바뀌고, 다시 켜면 모두 10:00부터 다시 셉니다.
 - 병이 많아 화면에 다 안 들어가면 "… 외 N개"로 줄입니다.
 - 59가지에 모두 걸리면 남은 시간 대신 빨간색 "모든 병에 걸림"이 나옵니다.
 - 08 강박증에 걸려 있으면 그 아래에 지금 해야 할 과제가 나옵니다.
@@ -102,7 +102,7 @@
 | `/disease list [플레이어]` | 걸린 병 목록과 도감 공개 수 |
 | `/disease codex unlock <플레이어> <번호 \| all>` | 병에 걸리지 않고 도감에만 공개 |
 | `/disease codex reset <플레이어>` | 도감 공개를 모두 비우기 |
-| `/disease timer [on \| off \| status]` | 10분 질병 타이머와 알약 보급 타이머 켜기·끄기·상태 보기(서버 전체, 저장됨) |
+| `/disease timer [on \| off \| status]` | 10분 질병 타이머와 알약 보급 타이머 켜기·끄기·상태 보기(서버 전체, 저장됨). 다시 켜면 질병 타이머는 10:00부터, 알약 보급 타이머는 멈췄던 데서부터 흐름 |
 
 `<플레이어>` 자리에는 이름이나 `@a`(모두), `@s`(나), `@p`(가장 가까운 사람)를 쓸 수 있습니다. 번호는 아래 표의 1~59입니다.
 
