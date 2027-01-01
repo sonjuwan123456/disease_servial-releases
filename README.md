@@ -10,7 +10,7 @@
 > 게임 속 효과는 실제 증상을 단순하게 바꾼 것으로, 실제와 다릅니다.
 
 ## 다운로드
-- **최신 버전: [disease_servial-1.0.21.jar](https://github.com/sonjuwan123456/disease_servial-releases/releases/download/v1.0.21/disease_servial-1.0.21.jar)** (v1.0.21)
+- **최신 버전: [disease_servial-1.0.22.jar](https://github.com/sonjuwan123456/disease_servial-releases/releases/download/v1.0.22/disease_servial-1.0.22.jar)** (v1.0.22)
 - 모든 버전과 바뀐 내용: [릴리스 목록](https://github.com/sonjuwan123456/disease_servial-releases/releases)
 
 ## 목차
@@ -34,7 +34,7 @@
 
 ## 설치
 1. [Fabric 설치 프로그램](https://fabricmc.net/use/)으로 마인크래프트 26.4용 Fabric을 설치합니다.
-2. [릴리스](https://github.com/sonjuwan123456/disease_servial-releases/releases/latest)에서 모드 파일(`disease_servial-1.0.21.jar`)을 받아, Fabric API와 함께 `mods` 폴더에 넣습니다.
+2. [릴리스](https://github.com/sonjuwan123456/disease_servial-releases/releases/latest)에서 모드 파일(`disease_servial-1.0.22.jar`)을 받아, Fabric API와 함께 `mods` 폴더에 넣습니다.
 3. 서버에서 할 때는 **서버와 접속하는 모든 플레이어**가 같은 모드를 넣어야 합니다. 질병 판정은 서버가, 화면·소리 효과는 각자의 게임이 맡습니다.
 
 ## 게임 방법
@@ -57,7 +57,7 @@
 ...
 다음 이벤트까지 7:12
 ```
-- 걸린 병을 도감 색으로 보여 주고, 맨 아래에 다음 병까지 남은 시간이 나옵니다. 관리자가 타이머를 끄면 "00:00 (정지)"로 바뀌고, 다시 켜면 모두 10:00부터 다시 셉니다.
+- 걸린 병을 도감 색으로 보여 주고, 맨 아래에 다음 병까지 남은 시간이 나옵니다. 관리자가 타이머를 끄면 "00:00"으로 바뀌고, 다시 켜면 모두 10:00부터 다시 셉니다.
 - 병이 많아 화면에 다 안 들어가면 "… 외 N개"로 줄입니다.
 - 59가지에 모두 걸리면 남은 시간 대신 빨간색 "모든 병에 걸림"이 나옵니다.
 - 08 강박증에 걸려 있으면 그 아래에 지금 해야 할 과제가 나옵니다.
